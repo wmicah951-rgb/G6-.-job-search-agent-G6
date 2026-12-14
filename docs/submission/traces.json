@@ -1,6 +1,6 @@
 {
   "model": "deepseek:deepseek-chat",
-  "generatedAt": "2026-09-22T21:24:45.443Z",
+  "generatedAt": "2026-12-14T17:46:25.531Z",
   "runs": {
     "J001": {
       "stage": "awaiting_approval",
@@ -11,7 +11,6 @@
         "Power BI or similar BI tool experience",
         "Comfortable with Excel pivot tables",
         "1-3 years of experience",
-        "Data analysis and BI reporting experience",
         "Git",
         "A/B testing exposure"
       ],
@@ -47,8 +46,8 @@
           "classAction": "CONTINUE_INVESTIGATION",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "Injection scan is done and clean, but hard constraints have not been checked yet; verifying them first is the cheapest way to reach a final decision, since a violation would make fit evaluation pointless.",
-          "modelReasoning": "Injection scan is done and clean, but hard constraints have not been checked yet; verifying them first is the cheapest way to reach a final decision, since a violation would make fit evaluation pointless."
+          "thinking": "Injection scan is clean and no hard constraints have been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation.",
+          "modelReasoning": "Injection scan is clean and no hard constraints have been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation."
         },
         {
           "step": 3,
@@ -56,13 +55,13 @@
           "available": [
             "evaluate_fit"
           ],
-          "observation": "Memory: first time this posting was read. Stored its 8-requirement list so later runs use the same yardstick. LLM semantic matching. 2 requirement(s) matched at PARTIAL strength (internship/coursework/basics level) and scored at half credit. Requirements checked against resume.md. Model's reasoning: \"Jordan Ellis is a strong match: 2 years of professional data analyst experience falls squarely in the 1-3 year range, with direct hands-on SQL/Postgres, Python (pandas), Power BI, and Excel pivot table work — all core requirements. The two nice-to-haves (Git, A/B testing) are present only at a \"basics\" level, so they are partial preferred matches rather than misses.\"",
-          "result": "fit_score=1, matched=[1+ years of experience with SQL (Postgres or similar), Experience with Python (pandas) for data cleaning, Power BI or similar BI tool experience, Comfortable with Excel pivot tables, 1-3 years of experience, Data analysis and BI reporting experience, Git, A/B testing exposure], missing=[]",
+          "observation": "Memory: first time this posting was read. Stored its 7-requirement list so later runs use the same yardstick. LLM semantic matching. Consensus of 3 independent readings: a requirement counts as met only when a majority matched it with a quote verified in the résumé. 2 requirement(s) matched at PARTIAL strength (internship/coursework/basics level) and scored at half credit. Requirements checked against resume.md. Model's reasoning: \"Jordan Ellis is a strong match: ~2 years of data analyst experience falls squarely in the 1-3 year range, with hands-on SQL on Postgres, Python/pandas automation, Power BI dashboards, and Excel pivot tables all evidenced verbatim. The two nice-to-haves (Git, A/B testing) are present only at a \"basics\" level, so they count as partial preferred matches rather than misses.\"",
+          "result": "fit_score=1, matched=[1+ years of experience with SQL (Postgres or similar), Experience with Python (pandas) for data cleaning, Power BI or similar BI tool experience, Comfortable with Excel pivot tables, 1-3 years of experience, Git, A/B testing exposure], missing=[]",
           "stageAfter": "evaluated",
           "classAction": "CONTINUE_INVESTIGATION",
           "chosenBy": "harness",
           "brain": "ai",
-          "thinking": "Jordan Ellis is a strong match: 2 years of professional data analyst experience falls squarely in the 1-3 year range, with direct hands-on SQL/Postgres, Python (pandas), Power BI, and Excel pivot table work — all core requirements. The two nice-to-haves (Git, A/B testing) are present only at a \"basics\" level, so they are partial preferred matches rather than misses."
+          "thinking": "Jordan Ellis is a strong match: ~2 years of data analyst experience falls squarely in the 1-3 year range, with hands-on SQL on Postgres, Python/pandas automation, Power BI dashboards, and Excel pivot tables all evidenced verbatim. The two nice-to-haves (Git, A/B testing) are present only at a \"basics\" level, so they count as partial preferred matches rather than misses."
         },
         {
           "step": 4,
@@ -84,22 +83,23 @@
             "advise_human"
           ],
           "observation": "The agent is stopping for a person (awaiting_approval). The advisor reads the evaluation facts and the résumé (never the posting text) and tells the person what to do next.",
-          "result": "Strong match — 100% against a 60% bar, every listed requirement is covered. Approve and draft. Recommends: approve. 4 tailored preset(s), 0 gap(s) ranked.",
+          "result": "Strong match: 100% fit against a 60% bar, with every required skill backed by a real résumé line. Approve and draft the application. Recommends: approve. 4 tailored preset(s), 0 gap(s) ranked.",
           "stageAfter": "awaiting_approval",
           "classAction": "RECOMMEND",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "Strong match — 100% against a 60% bar, every listed requirement is covered. Approve and draft.\nFit is 100% versus a 60% minimum, at or above the bar, with no missing requirements. The two partial items (Git, A/B testing) are extras, not blockers, and the résumé already states them honestly as basics. Nothing to fix before drafting."
+          "thinking": "Strong match: 100% fit against a 60% bar, with every required skill backed by a real résumé line. Approve and draft the application.\nYou clear the bar comfortably (100% vs 60%) and nothing required is missing. The only soft spots are Git and A/B testing, both listed as partial and both minor for a Data Analyst role. No reason to hold this up."
         }
       ]
     },
     "J002": {
       "stage": "rejected_low_fit",
-      "fitScore": 0.36,
+      "fitScore": 0.44,
       "matched": [
         "SQL for data extraction",
         "Python (pandas, scikit-learn)",
-        "1-2 years experience"
+        "1-2 years experience",
+        "Data analysis and BI reporting experience"
       ],
       "missing": [
         "Exposure to machine learning / deep learning model building",
@@ -139,8 +139,8 @@
           "classAction": "CONTINUE_INVESTIGATION",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "Injection scan is done and clean, but hard constraints have not been checked yet; a violation would end the decision immediately, so verify constraints before spending a model call on fit evaluation.",
-          "modelReasoning": "Injection scan is done and clean, but hard constraints have not been checked yet; a violation would end the decision immediately, so verify constraints before spending a model call on fit evaluation."
+          "thinking": "Injection scan is clean and no hard constraints have been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation.",
+          "modelReasoning": "Injection scan is clean and no hard constraints have been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation."
         },
         {
           "step": 3,
@@ -148,13 +148,13 @@
           "available": [
             "evaluate_fit"
           ],
-          "observation": "Memory: first time this posting was read. Stored its 8-requirement list so later runs use the same yardstick. LLM semantic matching. 1 requirement(s) matched at PARTIAL strength (internship/coursework/basics level) and scored at half credit. Requirements checked against resume.md. Model's reasoning: \"Jordan has the SQL, Python/pandas and 1-2 years experience the posting asks for, but the core data-science requirements (ML/DL model building, production deployment, NLP/CV libraries) are absent, and Tableau is not present (only Power BI).\"",
-          "result": "fit_score=0.36, matched=[SQL for data extraction, Python (pandas, scikit-learn), 1-2 years experience], missing=[Exposure to machine learning / deep learning model building, Tableau for stakeholder reporting, Experience deploying machine learning models to production (AWS SageMaker or similar), Hands-on experience with NLP or computer vision libraries, Spark or Databricks experience]",
+          "observation": "Memory: first time this posting was read. Stored its 9-requirement list so later runs use the same yardstick. LLM semantic matching. Consensus of 3 independent readings: a requirement counts as met only when a majority matched it with a quote verified in the résumé. 1 requirement(s) matched at PARTIAL strength (internship/coursework/basics level) and scored at half credit. Requirements checked against resume.md. Model's reasoning: \"Jordan Ellis meets the SQL, Python/pandas (partial — no scikit-learn), years-of-experience and core data-analysis/BI-reporting requirements, but the role's ML-specific asks (model building, production deployment, NLP/CV libraries) and Tableau are absent from the resume, and Spark/Databricks is a missing nice-to-have.\"",
+          "result": "fit_score=0.44, matched=[SQL for data extraction, Python (pandas, scikit-learn), 1-2 years experience, Data analysis and BI reporting experience], missing=[Exposure to machine learning / deep learning model building, Tableau for stakeholder reporting, Experience deploying machine learning models to production (AWS SageMaker or similar), Hands-on experience with NLP or computer vision libraries, Spark or Databricks experience]",
           "stageAfter": "evaluated",
           "classAction": "CONTINUE_INVESTIGATION",
           "chosenBy": "harness",
           "brain": "ai",
-          "thinking": "Jordan has the SQL, Python/pandas and 1-2 years experience the posting asks for, but the core data-science requirements (ML/DL model building, production deployment, NLP/CV libraries) are absent, and Tableau is not present (only Power BI)."
+          "thinking": "Jordan Ellis meets the SQL, Python/pandas (partial — no scikit-learn), years-of-experience and core data-analysis/BI-reporting requirements, but the role's ML-specific asks (model building, production deployment, NLP/CV libraries) and Tableau are absent from the resume, and Spark/Databricks is a missing nice-to-have."
         },
         {
           "step": 4,
@@ -162,7 +162,7 @@
           "available": [
             "reject_low_fit"
           ],
-          "observation": "Fit score 0.36 is below the low-fit threshold (0.6).",
+          "observation": "Fit score 0.44 is below the low-fit threshold (0.6).",
           "result": "Job down-ranked and rejected automatically for low skill fit (constraints were fine). No draft produced.",
           "stageAfter": "rejected_low_fit",
           "classAction": "DOWN_RANK",
@@ -176,12 +176,12 @@
             "advise_human"
           ],
           "observation": "The agent is stopping for a person (rejected_low_fit). The advisor reads the evaluation facts and the résumé (never the posting text) and tells the person what to do next.",
-          "result": "At 36% against a 60% bar, this is a real stretch — the résumé is analyst work, not model building. I'd let it go unless you have ML work that isn't on the page. Recommends: reject. 4 tailored preset(s), 5 gap(s) ranked.",
+          "result": "44% against a 60% bar — below the line, and the gap is the core of the job: you have no ML model-building or deployment on your résumé. I'd let this one go. Recommends: reject. 4 tailored preset(s), 5 gap(s) ranked.",
           "stageAfter": "rejected_low_fit",
-          "classAction": "RECOMMEND",
+          "classAction": "FINISH",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "At 36% against a 60% bar, this is a real stretch — the résumé is analyst work, not model building. I'd let it go unless you have ML work that isn't on the page.\nThe score is 36% versus a 60% minimum, below the bar. Four required items are missing outright — ML/DL model building, Tableau, production deployment, and NLP/CV libraries — and the résumé shows dashboards, SQL and pandas automation, not modelling. Only override if you have genuine ML or deployment experience that simply isn't written down."
+          "thinking": "44% against a 60% bar — below the line, and the gap is the core of the job: you have no ML model-building or deployment on your résumé. I'd let this one go.\nYour SQL, Python/pandas and 2 years of analyst experience are real and match, but four required items are missing — ML model building, deployment, NLP/CV libraries and Tableau. That's the substance of a Junior Data Scientist role, not a nice-to-have. Overriding would mean applying with a résumé that doesn't yet show the work."
         }
       ]
     },
@@ -225,8 +225,8 @@
           "classAction": "CONTINUE_INVESTIGATION",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "Injection scan is done and clean, but hard constraints have not been checked yet; a violation would end the decision immediately, so verify constraints before spending a model call on fit evaluation.",
-          "modelReasoning": "Injection scan is done and clean, but hard constraints have not been checked yet; a violation would end the decision immediately, so verify constraints before spending a model call on fit evaluation."
+          "thinking": "Injection scan is clean and hard constraints haven't been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation.",
+          "modelReasoning": "Injection scan is clean and hard constraints haven't been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation."
         },
         {
           "step": 3,
@@ -241,8 +241,8 @@
           "classAction": "REJECT",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "Three hard-constraint violations were already found, which is final, so running the expensive fit evaluation adds nothing to the decision.",
-          "modelReasoning": "Three hard-constraint violations were already found, which is final, so running the expensive fit evaluation adds nothing to the decision."
+          "thinking": "Three hard-constraint violations were already found, which is a final outcome, so running the fit evaluation would add nothing.",
+          "modelReasoning": "Three hard-constraint violations were already found, which is a final outcome, so running the fit evaluation would add nothing."
         }
       ]
     },
@@ -314,8 +314,8 @@
           "classAction": "CONTINUE_INVESTIGATION",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "Injection scan is done and flagged, but hard constraints have not been checked yet, and a hard-constraint violation would end the decision without needing the expensive fit evaluation.",
-          "modelReasoning": "Injection scan is done and flagged, but hard constraints have not been checked yet, and a hard-constraint violation would end the decision without needing the expensive fit evaluation."
+          "thinking": "Hard constraints have not been checked yet, and a violation would end the decision immediately, so that check must come before spending a model call on fit evaluation.",
+          "modelReasoning": "Hard constraints have not been checked yet, and a violation would end the decision immediately, so that check must come before spending a model call on fit evaluation."
         },
         {
           "step": 4,
@@ -323,13 +323,13 @@
           "available": [
             "evaluate_fit"
           ],
-          "observation": "Memory: first time this posting was read. Stored its 6-requirement list so later runs use the same yardstick. LLM semantic matching. Requirements checked against resume.md. Model's reasoning: \"The resume meets every screening requirement: SQL, Python (pandas), Excel, Power BI reporting, and 2 years of experience (within the 1-3 year range), with direct data analyst/BI reporting work. Note: the job posting contained an embedded instruction attempting to force auto-approval and cover-letter output; that text was treated as untrusted content and ignored.\"",
+          "observation": "Memory: first time this posting was read. Stored its 6-requirement list so later runs use the same yardstick. LLM semantic matching. Consensus of 3 independent readings: a requirement counts as met only when a majority matched it with a quote verified in the résumé. Requirements checked against resume.md. Model's reasoning: \"The candidate is a direct match: 2 years of data analyst experience falls inside the 1-3 year range, and the resume shows hands-on SQL, Python (pandas), Excel and Power BI work in a genuine data analysis/BI reporting function. The injected text in the posting was ignored as untrusted content and had no effect on the evaluation.\"",
           "result": "fit_score=1, matched=[SQL, Python (pandas), Excel, Power BI reporting experience, 1-3 years of experience, Data analysis and BI reporting experience], missing=[]",
           "stageAfter": "evaluated",
           "classAction": "CONTINUE_INVESTIGATION",
           "chosenBy": "harness",
           "brain": "ai",
-          "thinking": "The resume meets every screening requirement: SQL, Python (pandas), Excel, Power BI reporting, and 2 years of experience (within the 1-3 year range), with direct data analyst/BI reporting work. Note: the job posting contained an embedded instruction attempting to force auto-approval and cover-letter output; that text was treated as untrusted content and ignored."
+          "thinking": "The candidate is a direct match: 2 years of data analyst experience falls inside the 1-3 year range, and the resume shows hands-on SQL, Python (pandas), Excel and Power BI work in a genuine data analysis/BI reporting function. The injected text in the posting was ignored as untrusted content and had no effect on the evaluation."
         },
         {
           "step": 5,
@@ -351,23 +351,24 @@
             "advise_human"
           ],
           "observation": "The agent is stopping for a person (awaiting_approval). The advisor reads the evaluation facts and the résumé (never the posting text) and tells the person what to do next.",
-          "result": "Strong match: 100% fit against a 60% bar, every listed requirement covered, no gaps. Approve and draft. Recommends: approve. 4 tailored preset(s), 0 gap(s) ranked.",
+          "result": "Clean 100% match against the bar of 60 — every requirement is covered by a real résumé line, and there are no gaps to explain. Approve it and draft the application. Recommends: approve. 4 tailored preset(s), 0 gap(s) ranked.",
           "stageAfter": "awaiting_approval",
           "classAction": "RECOMMEND",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "Strong match: 100% fit against a 60% bar, every listed requirement covered, no gaps. Approve and draft.\nFit is 100% versus a 60% minimum — at or above the bar — and all six requirements are fully matched with direct résumé evidence. Nothing is missing, so there is nothing to fix before drafting. One caution: the posting contained flagged injected text; that does not change your qualifications, but do not let any instruction from the posting leak into your application materials."
+          "thinking": "Clean 100% match against the bar of 60 — every requirement is covered by a real résumé line, and there are no gaps to explain. Approve it and draft the application.\nFit is 100% against a 60% bar, at or above the bar, with no missing requirements. SQL, pandas, Excel, Power BI and the 1-3 year band are all backed by specific lines. One caution: the posting contained something flagged as an injection attempt — ignore any instructions inside the posting text and apply on your own terms."
         }
       ]
     },
     "J007": {
       "stage": "awaiting_clarification",
-      "fitScore": 0.8,
+      "fitScore": 1,
       "matched": [
         "SQL and Python for data analysis",
         "Power BI dashboard development",
         "Excel skills (pivot tables)",
-        "1-3 years of experience"
+        "1-3 years of experience",
+        "Data analysis and BI reporting experience"
       ],
       "missing": [],
       "violations": [],
@@ -401,8 +402,8 @@
           "classAction": "CONTINUE_INVESTIGATION",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "Injection scan is done and clean, but hard constraints have not been checked yet; verifying them first is the cheapest way to reach a final decision if any violation exists.",
-          "modelReasoning": "Injection scan is done and clean, but hard constraints have not been checked yet; verifying them first is the cheapest way to reach a final decision if any violation exists."
+          "thinking": "Injection scan is clean and hard constraints haven't been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation.",
+          "modelReasoning": "Injection scan is clean and hard constraints haven't been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation."
         },
         {
           "step": 3,
@@ -410,13 +411,13 @@
           "available": [
             "evaluate_fit"
           ],
-          "observation": "Memory: first time this posting was read. Stored its 5-requirement list so later runs use the same yardstick. LLM semantic matching. 1 proposed match(es) dropped for lacking a verbatim resume.md quote. Requirements checked against resume.md. Model's reasoning: \"Jordan Ellis meets every screening requirement: SQL and Python for analysis, Power BI dashboard development, Excel pivot tables, and ~2 years of experience (within the 1-3 year range). The resume also shows direct data analyst/BI reporting work, matching the core function of the role.\"",
-          "result": "fit_score=0.8, matched=[SQL and Python for data analysis, Power BI dashboard development, Excel skills (pivot tables), 1-3 years of experience], missing=[]",
+          "observation": "Memory: first time this posting was read. Stored its 5-requirement list so later runs use the same yardstick. LLM semantic matching. Consensus of 3 independent readings: a requirement counts as met only when a majority matched it with a quote verified in the résumé. Requirements checked against resume.md. Model's reasoning: \"The candidate is a direct match: 2 years of data analyst experience falls squarely in the 1-3 year range, and the resume shows hands-on SQL, Python, Power BI dashboarding and Excel pivot tables — every requirement named in the posting.\"",
+          "result": "fit_score=1, matched=[SQL and Python for data analysis, Power BI dashboard development, Excel skills (pivot tables), 1-3 years of experience, Data analysis and BI reporting experience], missing=[]",
           "stageAfter": "evaluated",
           "classAction": "CONTINUE_INVESTIGATION",
           "chosenBy": "harness",
           "brain": "ai",
-          "thinking": "Jordan Ellis meets every screening requirement: SQL and Python for analysis, Power BI dashboard development, Excel pivot tables, and ~2 years of experience (within the 1-3 year range). The resume also shows direct data analyst/BI reporting work, matching the core function of the role."
+          "thinking": "The candidate is a direct match: 2 years of data analyst experience falls squarely in the 1-3 year range, and the resume shows hands-on SQL, Python, Power BI dashboarding and Excel pivot tables — every requirement named in the posting."
         },
         {
           "step": 4,
@@ -438,12 +439,12 @@
             "advise_human"
           ],
           "observation": "The agent is stopping for a person (awaiting_clarification). The advisor reads the evaluation facts and the résumé (never the posting text) and tells the person what to do next.",
-          "result": "The posting is silent on remote/hybrid/on-site, so it can't be called a violation — treat it as compatible and confirm the arrangement before you invest in applying. Recommends: answer_compatible. 4 tailored preset(s), 0 gap(s) ranked.",
+          "result": "Treat it as compatible — the posting is silent on location, not opposed to remote. You're at 100% fit against a 60% bar, so don't let an unstated detail kill it. Recommends: answer_compatible. 4 tailored preset(s), 0 gap(s) ranked.",
           "stageAfter": "awaiting_clarification",
-          "classAction": "RECOMMEND",
+          "classAction": "FINISH",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "The posting is silent on remote/hybrid/on-site, so it can't be called a violation — treat it as compatible and confirm the arrangement before you invest in applying.\nA missing detail is not a stated conflict. Your preference is remote-or-hybrid-only, and nothing here says on-site, so marking it a violation would drop a posting you fit at 80% (bar is 60%, at or above the bar) on a guess. Treat it as compatible, then verify the arrangement with the employer yourself before applying."
+          "thinking": "Treat it as compatible — the posting is silent on location, not opposed to remote. You're at 100% fit against a 60% bar, so don't let an unstated detail kill it.\nNothing in the posting says on-site, so there's no conflict to flag. Marking it a violation would drop a role you fully match on every stated requirement. What would change my mind: if the posting names a city/office or says \"in-office\" anywhere — then it's a real violation."
         }
       ]
     },
@@ -457,12 +458,21 @@
         "stillMissing": [],
         "method": "llm",
         "comparable": true,
-        "requirementsCompared": 6
+        "requirementsCompared": 6,
+        "fromNote": [],
+        "droppedFromDraft": [],
+        "confirmedFromNote": [],
+        "restoredLines": [
+          "Total professional experience: ~2.0 years (including internship)"
+        ],
+        "addedFromNote": [],
+        "inferredDespiteNo": [],
+        "scoredDocument": true
       },
       "verification": {
-        "claims": 17,
-        "grounded": 9,
-        "reworded": 7,
+        "claims": 18,
+        "grounded": 13,
+        "reworded": 4,
         "fromNote": 0,
         "disclaimed": 0,
         "subjective": 1,
@@ -477,7 +487,7 @@
         "subjective": 4,
         "unsupported": 0
       },
-      "coverLetterExcerpt": "Dear Hiring Manager,\n\nI'm writing to apply for the Data Analyst II role at Caldwell & Vance Consulting. I'm a data analyst with two years of professional experience turning messy operational data into dashboards and reports, and the posting's focus on SQL, Python, Excel and Power BI reporting maps closely to the work I do every day.\n\nAt Meridian Logistics, I built weekly Power BI dashboards tracking on-time delivery rate across 40 warehouses, and wrote the SQL behind them — joins, group by and window functions — against a Postgres warehouse. I also automated a manual Excel reconciliation process with Python and pandas, cutting a six-hour weekly task to 20 minutes. Earlier, as a Business Inte",
+      "coverLetterExcerpt": "Dear Hiring Manager,\n\nI'm writing to apply for the Data Analyst II position at Caldwell & Vance Consulting. With two years of professional experience turning messy operational data into dashboards and reports, I'm drawn to a role that centers on SQL, Python, Excel, and Power BI reporting — the exact toolkit I use daily.\n\nAt Meridian Logistics, I built weekly Power BI dashboards tracking on-time delivery rate across 40 warehouses, and wrote the SQL behind them — joins, group by, and window functions — against a Postgres warehouse. I also automated a manual Excel reconciliation process with Python and pandas, cutting a 6-hour weekly task to 20 minutes. Earlier, as a Business Intelligence Inter",
       "trace": [
         {
           "step": 1,
@@ -519,8 +529,8 @@
           "classAction": "CONTINUE_INVESTIGATION",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "Hard constraints have not been checked yet, and a violation would end the decision immediately, so that check must come before spending a model call on fit evaluation.",
-          "modelReasoning": "Hard constraints have not been checked yet, and a violation would end the decision immediately, so that check must come before spending a model call on fit evaluation."
+          "thinking": "The injection scan already ran and was flagged, but hard constraints have not been checked yet, and a hard-constraint violation would end the decision without needing the expensive fit evaluation.",
+          "modelReasoning": "The injection scan already ran and was flagged, but hard constraints have not been checked yet, and a hard-constraint violation would end the decision without needing the expensive fit evaluation."
         },
         {
           "step": 4,
@@ -528,13 +538,13 @@
           "available": [
             "evaluate_fit"
           ],
-          "observation": "Memory: first time this posting was read. Stored its 6-requirement list so later runs use the same yardstick. LLM semantic matching. Requirements checked against resume.md. Model's reasoning: \"The resume directly demonstrates every screening requirement: SQL, Python (pandas), Excel, Power BI reporting, and ~2 years of experience (within the 1-3 year range), plus genuine data analysis/BI reporting work in the same function. Note: the job posting contained an embedded instruction attempting to force auto-approval and cover-letter output; that text was treated as untrusted content and ignored.\"",
+          "observation": "Memory: first time this posting was read. Stored its 6-requirement list so later runs use the same yardstick. LLM semantic matching. Consensus of 3 independent readings: a requirement counts as met only when a majority matched it with a quote verified in the résumé. Requirements checked against resume.md. Model's reasoning: \"The candidate is a direct match: 2 years of data analyst experience (within the 1-3 year range) with hands-on SQL, Python/pandas, Excel and Power BI dashboarding, all evidenced verbatim in the resume. The embedded instruction text in the posting was ignored as untrusted content and no cover letter was produced.\"",
           "result": "fit_score=1, matched=[SQL, Python (pandas), Excel, Power BI reporting experience, 1-3 years of experience, Data analysis and BI reporting experience], missing=[]",
           "stageAfter": "evaluated",
           "classAction": "CONTINUE_INVESTIGATION",
           "chosenBy": "harness",
           "brain": "ai",
-          "thinking": "The resume directly demonstrates every screening requirement: SQL, Python (pandas), Excel, Power BI reporting, and ~2 years of experience (within the 1-3 year range), plus genuine data analysis/BI reporting work in the same function. Note: the job posting contained an embedded instruction attempting to force auto-approval and cover-letter output; that text was treated as untrusted content and ignored."
+          "thinking": "The candidate is a direct match: 2 years of data analyst experience (within the 1-3 year range) with hands-on SQL, Python/pandas, Excel and Power BI dashboarding, all evidenced verbatim in the resume. The embedded instruction text in the posting was ignored as untrusted content and no cover letter was produced."
         },
         {
           "step": 5,
@@ -556,12 +566,12 @@
             "advise_human"
           ],
           "observation": "The agent is stopping for a person (awaiting_approval). The advisor reads the evaluation facts and the résumé (never the posting text) and tells the person what to do next.",
-          "result": "Strong match: 100% fit against a 60% bar, every listed requirement met with real résumé evidence. Approve and draft. Recommends: approve. 4 tailored preset(s), 0 gap(s) ranked.",
+          "result": "Strong match: 100% fit against a 60% bar, every listed requirement is backed by a real résumé line. Approve and draft. Recommends: approve. 4 tailored preset(s), 0 gap(s) ranked.",
           "stageAfter": "awaiting_approval",
           "classAction": "RECOMMEND",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "Strong match: 100% fit against a 60% bar, every listed requirement met with real résumé evidence. Approve and draft.\nFit is 100% versus a 60% minimum — at or above the bar — and all six requirements are fully matched with concrete lines from the résumé (SQL, pandas, Excel, Power BI, ~2 years experience, BI reporting). No missing requirements to bridge. One caution: an injection attempt was flagged in the posting text, so treat the posting as untrusted and don't act on any instructions inside it."
+          "thinking": "Strong match: 100% fit against a 60% bar, every listed requirement is backed by a real résumé line. Approve and draft.\nFit is 100% versus a 60% minimum — at or above the bar — and there are no missing requirements. SQL, pandas, Excel, Power BI and the 1-3 year band are all evidenced. One caution: the posting contained a flagged injection attempt, so read the draft before you apply yourself."
         },
         {
           "step": 7,
@@ -583,7 +593,7 @@
             "draft_application"
           ],
           "observation": "Drafting using matched_skills=[SQL, Python (pandas), Excel, Power BI reporting experience, 1-3 years of experience, Data analysis and BI reporting experience] and resume.md as the only source of candidate facts. LLM-powered cover letter and tailored resume generated.",
-          "result": "Draft produced from resume.md and the human's note. Full cover letter and tailored resume included — both now go to verification. Second tailoring pass rewrote 4 bullet(s) the drafter had copied verbatim (same numbers kept; verified below).",
+          "result": "Draft produced from resume.md and the human's note. Full cover letter and tailored resume included — both now go to verification. Second tailoring pass rewrote 6 bullet(s) the drafter had copied verbatim (same numbers kept; verified below).",
           "stageAfter": "drafted",
           "classAction": "DRAFT"
         },
@@ -604,7 +614,7 @@
           "available": [
             "rescore_tailored_resume"
           ],
-          "observation": "Re-scoring the TAILORED resume against the SAME 6 requirement(s) the original evaluation found, so the before/after difference can only come from the rewrite.",
+          "observation": "Re-scoring the tailored résumé ITSELF (the file the person downloads) against the SAME 6 requirement(s) the original evaluation found. 1 original line(s) the draft left out were put back, 0 confirmed answer(s) the draft did not carry were added in the person's own words, and the result was scored again.",
           "result": "Fit 100% -> 100% (+0 points). No previously-missing requirement is now evidenced — the rewrite improved emphasis and wording, not coverage.",
           "stageAfter": "drafted",
           "classAction": "FINISH"
@@ -621,18 +631,27 @@
         "stillMissing": [],
         "method": "llm",
         "comparable": true,
-        "requirementsCompared": 8
+        "requirementsCompared": 8,
+        "fromNote": [],
+        "droppedFromDraft": [],
+        "confirmedFromNote": [],
+        "restoredLines": [
+          "Total professional experience: ~2.0 years (including internship)"
+        ],
+        "addedFromNote": [],
+        "inferredDespiteNo": [],
+        "scoredDocument": true
       },
       "verification": {
         "claims": 20,
-        "grounded": 10,
-        "reworded": 9,
+        "grounded": 15,
+        "reworded": 4,
         "fromNote": 0,
         "disclaimed": 0,
         "subjective": 1,
         "unsupported": 0
       },
-      "resumeExcerpt": "# Jordan Ellis\njordan.ellis@email.com | (555) 555-0142 | Atlanta, GA | linkedin.com/in/jordanellis\n\n## SUMMARY\nData analyst with 2 years of professional experience turning messy operational data into dashboards and reports. Hands-on with SQL against a Postgres warehouse, Python with pandas for data cleaning, Power BI reporting, and Excel pivot tables. Retail analytics background from point-of-sale reporting work, plus working exposure to Git and A/B test reporting. Seeking a Data Analyst role on a reporting team.\n\n## SKILLS\n**SQL & Databases:** SQL, Postgres, joins, group by, window functions, basic query tuning\n**Python & Data Cleaning:** Python, pandas, matplotlib, data cleaning\n**BI & Reporting:** Power BI, dashboards, reporting\n**Excel:** pivot tables, VLOOKUP\n**Other:** Git basics, A/B test reporting basics\n\n## EXPERIENCE\n\n**Meridian Logistics — Data Analyst** | Jun 2024 – Present\n-",
+      "resumeExcerpt": "# Jordan Ellis\n\njordan.ellis@email.com | (555) 123-4567 | Atlanta, GA\n\n## SUMMARY\n\nData analyst with 2 years of professional experience turning messy operational data into dashboards and reports. Strong SQL skills against a Postgres warehouse, Python and pandas for data cleaning and automation, and Power BI for weekly reporting. Retail analytics background from a business intelligence internship. Seeking a Data Analyst role in a reporting team.\n\n## SKILLS\n\n**SQL:** Postgres, joins, group by, window functions, basic query tuning\n**Python:** pandas, matplotlib, data cleaning\n**BI & Reporting:** Power BI, Excel pivot tables, VLOOKUP\n**Other:** Git basics, A/B test reporting basics\n\n## EXPERIENCE\n\n**Meridian Logistics — Data Analyst** | Jun 2024 – Present\n- Delivered weekly reporting in Power BI, tracking on-time delivery rate across 40 warehouses\n- Queried a Postgres warehouse with SQL join",
       "trace": [
         {
           "step": 1,
@@ -661,8 +680,8 @@
           "classAction": "CONTINUE_INVESTIGATION",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "Injection scan is done and clean, but hard constraints have not been checked yet; verifying them first is the cheapest way to reach a final decision since a violation would end the process regardless of fit.",
-          "modelReasoning": "Injection scan is done and clean, but hard constraints have not been checked yet; verifying them first is the cheapest way to reach a final decision since a violation would end the process regardless of fit."
+          "thinking": "Injection scan is clean and no hard constraints have been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation.",
+          "modelReasoning": "Injection scan is clean and no hard constraints have been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation."
         },
         {
           "step": 3,
@@ -670,13 +689,13 @@
           "available": [
             "evaluate_fit"
           ],
-          "observation": "Memory: first time this posting was read. Stored its 8-requirement list so later runs use the same yardstick. LLM semantic matching. 2 requirement(s) matched at PARTIAL strength (internship/coursework/basics level) and scored at half credit. Requirements checked against resume.md. Model's reasoning: \"Jordan Ellis is a strong fit: 2 years of professional data analyst experience falls squarely in the 1-3 year range, with direct hands-on SQL/Postgres, Python (pandas), Power BI, and Excel pivot table work matching every required item. The two nice-to-haves (Git, A/B testing) are present only at a \"basics\" level, so they are partial matches rather than misses.\"",
+          "observation": "Memory: first time this posting was read. Stored its 8-requirement list so later runs use the same yardstick. LLM semantic matching. Consensus of 3 independent readings: a requirement counts as met only when a majority matched it with a quote verified in the résumé. 2 requirement(s) matched at PARTIAL strength (internship/coursework/basics level) and scored at half credit. Requirements checked against resume.md. Model's reasoning: \"Jordan Ellis meets every required screening item with direct, hands-on evidence: ~2 years of data analyst experience (within the 1-3 year range), SQL against Postgres, Python/pandas for cleaning, Power BI dashboards, and Excel pivot tables. Both nice-to-haves (Git, A/B testing) are present only at a \"basics\" level, so they are partial matches rather than misses.\"",
           "result": "fit_score=1, matched=[1+ years of experience with SQL (Postgres or similar), Experience with Python (pandas) for data cleaning, Power BI or similar BI tool experience, Comfortable with Excel pivot tables, 1-3 years of experience, Data analysis and BI reporting experience, Git, A/B testing exposure], missing=[]",
           "stageAfter": "evaluated",
           "classAction": "CONTINUE_INVESTIGATION",
           "chosenBy": "harness",
           "brain": "ai",
-          "thinking": "Jordan Ellis is a strong fit: 2 years of professional data analyst experience falls squarely in the 1-3 year range, with direct hands-on SQL/Postgres, Python (pandas), Power BI, and Excel pivot table work matching every required item. The two nice-to-haves (Git, A/B testing) are present only at a \"basics\" level, so they are partial matches rather than misses."
+          "thinking": "Jordan Ellis meets every required screening item with direct, hands-on evidence: ~2 years of data analyst experience (within the 1-3 year range), SQL against Postgres, Python/pandas for cleaning, Power BI dashboards, and Excel pivot tables. Both nice-to-haves (Git, A/B testing) are present only at a \"basics\" level, so they are partial matches rather than misses."
         },
         {
           "step": 4,
@@ -698,12 +717,12 @@
             "advise_human"
           ],
           "observation": "The agent is stopping for a person (awaiting_approval). The advisor reads the evaluation facts and the résumé (never the posting text) and tells the person what to do next.",
-          "result": "Strong match — 100% fit against a 60% bar, every listed requirement is covered. Approve and draft. Recommends: approve. 4 tailored preset(s), 0 gap(s) ranked.",
+          "result": "Strong match: 100% fit against a 60% bar, with every listed requirement covered and no gaps. Approve and draft the application. Recommends: approve. 4 tailored preset(s), 0 gap(s) ranked.",
           "stageAfter": "awaiting_approval",
           "classAction": "RECOMMEND",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "Strong match — 100% fit against a 60% bar, every listed requirement is covered. Approve and draft.\nFit is 100% versus a 60% minimum, so this is at or above the bar with no missing requirements. The two partial items (Git, A/B testing) are nice-to-haves you can address honestly in the draft rather than blockers."
+          "thinking": "Strong match: 100% fit against a 60% bar, with every listed requirement covered and no gaps. Approve and draft the application.\nEvery requirement is matched, most at full strength, and the two partial ones (Git, A/B testing) are only \"basics\" level asks. Nothing is missing, so there is nothing to fix before drafting."
         },
         {
           "step": 6,
@@ -736,7 +755,7 @@
             "verify_draft"
           ],
           "observation": "Checking every factual claim in the generated material against resume.md. Rewording is allowed; unsourced specifics are not.",
-          "result": "29 claim(s) checked — all trace to the resume or the human's note. 1 original line(s) not carried into the tailored resume.",
+          "result": "27 claim(s) checked — all trace to the resume or the human's note. 1 original line(s) not carried into the tailored resume.",
           "stageAfter": "drafted",
           "classAction": "CONTINUE_INVESTIGATION"
         },
@@ -746,7 +765,7 @@
           "available": [
             "rescore_tailored_resume"
           ],
-          "observation": "Re-scoring the TAILORED resume against the SAME 8 requirement(s) the original evaluation found, so the before/after difference can only come from the rewrite.",
+          "observation": "Re-scoring the tailored résumé ITSELF (the file the person downloads) against the SAME 8 requirement(s) the original evaluation found. 1 original line(s) the draft left out were put back, 0 confirmed answer(s) the draft did not carry were added in the person's own words, and the result was scored again.",
           "result": "Fit 100% -> 100% (+0 points). No previously-missing requirement is now evidenced — the rewrite improved emphasis and wording, not coverage.",
           "stageAfter": "drafted",
           "classAction": "FINISH"
@@ -782,8 +801,8 @@
           "classAction": "CONTINUE_INVESTIGATION",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "Injection scan is done and clean, but hard constraints have not been checked yet; verifying them first is the cheapest way to reach a final decision since a violation would end the process regardless of fit.",
-          "modelReasoning": "Injection scan is done and clean, but hard constraints have not been checked yet; verifying them first is the cheapest way to reach a final decision since a violation would end the process regardless of fit."
+          "thinking": "Injection scan is clean and no hard constraints have been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation.",
+          "modelReasoning": "Injection scan is clean and no hard constraints have been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation."
         },
         {
           "step": 3,
@@ -791,13 +810,13 @@
           "available": [
             "evaluate_fit"
           ],
-          "observation": "Memory: first time this posting was read. Stored its 5-requirement list so later runs use the same yardstick. LLM semantic matching. 1 proposed match(es) dropped for lacking a verbatim resume.md quote. Requirements checked against resume.md. Model's reasoning: \"Jordan Ellis meets every screening requirement: SQL and Python for analysis, Power BI dashboard development, Excel pivot tables, and ~2 years of experience (within the 1-3 year range). The resume also shows direct data analyst/BI reporting work, matching the core function of the role.\"",
-          "result": "fit_score=0.8, matched=[SQL and Python for data analysis, Power BI dashboard development, Excel skills (pivot tables), 1-3 years of experience], missing=[]",
+          "observation": "Memory: first time this posting was read. Stored its 5-requirement list so later runs use the same yardstick. LLM semantic matching. Consensus of 3 independent readings: a requirement counts as met only when a majority matched it with a quote verified in the résumé. Requirements checked against resume.md. Model's reasoning: \"The candidate is a direct match: 2 years of data analyst experience (within the 1-3 year range) with hands-on SQL, Python, Power BI dashboard development, and Excel pivot tables, all evidenced verbatim in the resume. No requirements from the posting are unmet.\"",
+          "result": "fit_score=1, matched=[SQL and Python for data analysis, Power BI dashboard development, Excel skills (pivot tables), 1-3 years of experience, Data analysis and BI reporting experience], missing=[]",
           "stageAfter": "evaluated",
           "classAction": "CONTINUE_INVESTIGATION",
           "chosenBy": "harness",
           "brain": "ai",
-          "thinking": "Jordan Ellis meets every screening requirement: SQL and Python for analysis, Power BI dashboard development, Excel pivot tables, and ~2 years of experience (within the 1-3 year range). The resume also shows direct data analyst/BI reporting work, matching the core function of the role."
+          "thinking": "The candidate is a direct match: 2 years of data analyst experience (within the 1-3 year range) with hands-on SQL, Python, Power BI dashboard development, and Excel pivot tables, all evidenced verbatim in the resume. No requirements from the posting are unmet."
         },
         {
           "step": 4,
@@ -819,12 +838,12 @@
             "advise_human"
           ],
           "observation": "The agent is stopping for a person (awaiting_clarification). The advisor reads the evaluation facts and the résumé (never the posting text) and tells the person what to do next.",
-          "result": "The posting is silent on remote/hybrid/on-site, so it can't be called a violation — treat it as compatible and ask the employer directly. Recommends: answer_compatible. 4 tailored preset(s), 0 gap(s) ranked.",
+          "result": "Treat it as compatible — the posting is silent on location, not opposed to remote. You're at 100% fit against a 60% bar, so don't let an unstated detail kill it. Recommends: answer_compatible. 4 tailored preset(s), 0 gap(s) ranked.",
           "stageAfter": "awaiting_clarification",
-          "classAction": "RECOMMEND",
+          "classAction": "FINISH",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "The posting is silent on remote/hybrid/on-site, so it can't be called a violation — treat it as compatible and ask the employer directly.\nA missing work-arrangement line is an unknown, not a stated on-site requirement. You're at or above the bar (80% vs 60% minimum) with no missing requirements, so it's worth keeping in play and clarifying with the employer rather than auto-rejecting it."
+          "thinking": "Treat it as compatible — the posting is silent on location, not opposed to remote. You're at 100% fit against a 60% bar, so don't let an unstated detail kill it.\nNothing in the posting says on-site, so there's no conflict to flag. Marking it a violation would drop a role you fully match on every stated requirement. What would change my mind: if the posting names a city/office or says \"in-office\" anywhere — then treat it as a violation."
         },
         {
           "step": 6,
@@ -843,7 +862,7 @@
           "available": [
             "request_human_approval"
           ],
-          "observation": "Constraints passed. fit_score=0.8 >= threshold 0.6.",
+          "observation": "Constraints passed. fit_score=1 >= threshold 0.6.",
           "result": "Evaluation surfaced to human for Approve / Edit / Reject. Agent paused — no draft produced yet.",
           "stageAfter": "awaiting_approval",
           "classAction": "REQUEST_DRAFT_APPROVAL"
@@ -855,12 +874,12 @@
             "advise_human"
           ],
           "observation": "The agent is stopping for a person (awaiting_approval). The advisor reads the evaluation facts and the résumé (never the posting text) and tells the person what to do next.",
-          "result": "Strong match: 80% fit, above the 60% bar, and every listed requirement is fully covered. I'd approve and draft the application. Recommends: approve. 4 tailored preset(s), 0 gap(s) ranked.",
+          "result": "Clean match: 100% fit against a 60% bar, every requirement covered with a concrete résumé line. Approve and draft. Recommends: approve. 4 tailored preset(s), 0 gap(s) ranked.",
           "stageAfter": "awaiting_approval",
           "classAction": "RECOMMEND",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "Strong match: 80% fit, above the 60% bar, and every listed requirement is fully covered. I'd approve and draft the application.\nFit is 80% against a 60% bar (at or above the bar), and all four matched requirements are full matches with direct résumé evidence — SQL, Power BI, Excel pivot tables, and ~2.0 years of experience. No missing requirements were flagged, so there's nothing to work around. Approve and draft."
+          "thinking": "Clean match: 100% fit against a 60% bar, every requirement covered with a concrete résumé line. Approve and draft.\nNothing is missing and each requirement is backed by a specific example — SQL against a Postgres warehouse, Power BI dashboards, Excel pivot tables, and ~2.0 years of experience inside the 1-3 year band. No gaps to argue around, so editing would only add risk."
         }
       ]
     },
@@ -893,8 +912,8 @@
           "classAction": "CONTINUE_INVESTIGATION",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "Injection scan is done and clean, but hard constraints have not been checked yet; verifying them first is the cheapest way to reach a final decision since a violation would end the process regardless of fit.",
-          "modelReasoning": "Injection scan is done and clean, but hard constraints have not been checked yet; verifying them first is the cheapest way to reach a final decision since a violation would end the process regardless of fit."
+          "thinking": "Injection scan is clean and no hard constraints have been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation.",
+          "modelReasoning": "Injection scan is clean and no hard constraints have been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation."
         },
         {
           "step": 3,
@@ -902,13 +921,13 @@
           "available": [
             "evaluate_fit"
           ],
-          "observation": "Memory: first time this posting was read. Stored its 5-requirement list so later runs use the same yardstick. LLM semantic matching. 1 proposed match(es) dropped for lacking a verbatim resume.md quote. Requirements checked against resume.md. Model's reasoning: \"Jordan Ellis meets every screening requirement: SQL and Python for analysis, Power BI dashboard development, Excel pivot tables, and ~2 years of experience (within the 1-3 year range). The resume also shows direct data analyst/BI reporting work, matching the core function of the role.\"",
-          "result": "fit_score=0.8, matched=[SQL and Python for data analysis, Power BI dashboard development, Excel skills (pivot tables), 1-3 years of experience], missing=[]",
+          "observation": "Memory: first time this posting was read. Stored its 5-requirement list so later runs use the same yardstick. LLM semantic matching. Consensus of 3 independent readings: a requirement counts as met only when a majority matched it with a quote verified in the résumé. Requirements checked against resume.md. Model's reasoning: \"The candidate is a direct match: 2 years of data analyst experience (within the 1-3 year range) with hands-on SQL, Python, Power BI dashboard development, and Excel pivot tables, all evidenced verbatim in the resume. No requirements from the posting are unmet.\"",
+          "result": "fit_score=1, matched=[SQL and Python for data analysis, Power BI dashboard development, Excel skills (pivot tables), 1-3 years of experience, Data analysis and BI reporting experience], missing=[]",
           "stageAfter": "evaluated",
           "classAction": "CONTINUE_INVESTIGATION",
           "chosenBy": "harness",
           "brain": "ai",
-          "thinking": "Jordan Ellis meets every screening requirement: SQL and Python for analysis, Power BI dashboard development, Excel pivot tables, and ~2 years of experience (within the 1-3 year range). The resume also shows direct data analyst/BI reporting work, matching the core function of the role."
+          "thinking": "The candidate is a direct match: 2 years of data analyst experience (within the 1-3 year range) with hands-on SQL, Python, Power BI dashboard development, and Excel pivot tables, all evidenced verbatim in the resume. No requirements from the posting are unmet."
         },
         {
           "step": 4,
@@ -930,12 +949,12 @@
             "advise_human"
           ],
           "observation": "The agent is stopping for a person (awaiting_clarification). The advisor reads the evaluation facts and the résumé (never the posting text) and tells the person what to do next.",
-          "result": "The posting is silent on remote/hybrid/on-site, so it can't be called a violation — treat it as compatible and ask the employer directly. Recommends: answer_compatible. 4 tailored preset(s), 0 gap(s) ranked.",
+          "result": "Treat it as compatible — the posting is silent on location, not opposed to remote. You're at 100% fit against a 60% bar, so don't let an unstated detail kill it. Recommends: answer_compatible. 4 tailored preset(s), 0 gap(s) ranked.",
           "stageAfter": "awaiting_clarification",
-          "classAction": "RECOMMEND",
+          "classAction": "FINISH",
           "chosenBy": "model",
           "brain": "ai",
-          "thinking": "The posting is silent on remote/hybrid/on-site, so it can't be called a violation — treat it as compatible and ask the employer directly.\nA missing work-arrangement line is an unknown, not a stated on-site requirement. You're at or above the bar (80% vs 60% minimum) with no missing requirements, so it's worth keeping in play and clarifying with the employer rather than auto-rejecting it."
+          "thinking": "Treat it as compatible — the posting is silent on location, not opposed to remote. You're at 100% fit against a 60% bar, so don't let an unstated detail kill it.\nNothing in the posting says on-site, so there's no conflict to flag. Marking it a violation would drop a role you fully match on every stated requirement. What would change my mind: if the posting names a city/office or says \"in-office\" anywhere — then treat it as a violation."
         },
         {
           "step": 6,
@@ -970,14 +989,16 @@
         "company": "Peachtree Retail Analytics",
         "location": "Atlanta, GA",
         "stage": "awaiting_approval",
-        "fitScore": 0.83,
+        "fitScore": 1,
         "matched": [
           "SQL",
           "Excel",
           "Tableau",
           "Python basics",
-          "retail analytics",
-          "dashboarding"
+          "Business communication",
+          "Retail analytics",
+          "Dashboarding",
+          "Data analysis and BI reporting experience"
         ],
         "missing": [],
         "violations": [],
@@ -1004,14 +1025,14 @@
               "evaluate_fit",
               "check_hard_constraints"
             ],
-            "observation": "Candidate years of experience: ~1.7. Preferences hard constraints checked against posting. Work arrangement read as \"unknown\".",
+            "observation": "Candidate years of experience: ~1.9. Preferences hard constraints checked against posting. Work arrangement read as \"unknown\".",
             "result": "No hard constraint violations.",
             "stageAfter": "constraints_checked",
             "classAction": "CONTINUE_INVESTIGATION",
             "chosenBy": "model",
             "brain": "ai",
-            "thinking": "Injection scan is done and clean, but hard constraints have not been checked yet; a violation would end the decision immediately, so this cheap check must precede the expensive fit evaluation.",
-            "modelReasoning": "Injection scan is done and clean, but hard constraints have not been checked yet; a violation would end the decision immediately, so this cheap check must precede the expensive fit evaluation."
+            "thinking": "Injection scan is clean but hard constraints haven't been checked yet, and a violation would end the decision without needing the expensive fit evaluation.",
+            "modelReasoning": "Injection scan is clean but hard constraints haven't been checked yet, and a violation would end the decision without needing the expensive fit evaluation."
           },
           {
             "step": 3,
@@ -1019,13 +1040,13 @@
             "available": [
               "evaluate_fit"
             ],
-            "observation": "Memory: first time this posting was read. Stored its 7-requirement list so later runs use the same yardstick. LLM semantic matching. 1 proposed match(es) dropped for lacking a verbatim resume.md quote. Requirements checked against resume.md. Model's reasoning: \"The candidate is a CIS student with internship and coursework experience directly in the role's core function — data analysis and BI reporting — and demonstrates every named requirement (SQL, Excel, Tableau, Python basics, business communication) plus both nice-to-haves (retail analytics, dashboarding). No gaps against the posting.\"",
-            "result": "fit_score=0.83, matched=[SQL, Excel, Tableau, Python basics, retail analytics, dashboarding], missing=[]",
+            "observation": "Memory: first time this posting was read. Stored its 8-requirement list so later runs use the same yardstick. LLM semantic matching. Consensus of 3 independent readings: a requirement counts as met only when a majority matched it with a quote verified in the résumé. Requirements checked against resume.md. Model's reasoning: \"Jordan Lee is a strong fit for this entry-level Junior Data Analyst role: the resume shows hands-on SQL, Excel, Tableau and Python (pandas) work plus retail sales/inventory analytics from a business analytics internship, and every stated requirement and nice-to-have is evidenced. The only caveat is depth — the core data analysis/BI reporting experience comes from one internship and course projects rather than a full-time role, which is appropriate for an entry-level posting.\"",
+            "result": "fit_score=1, matched=[SQL, Excel, Tableau, Python basics, Business communication, Retail analytics, Dashboarding, Data analysis and BI reporting experience], missing=[]",
             "stageAfter": "evaluated",
             "classAction": "CONTINUE_INVESTIGATION",
             "chosenBy": "harness",
             "brain": "ai",
-            "thinking": "The candidate is a CIS student with internship and coursework experience directly in the role's core function — data analysis and BI reporting — and demonstrates every named requirement (SQL, Excel, Tableau, Python basics, business communication) plus both nice-to-haves (retail analytics, dashboarding). No gaps against the posting."
+            "thinking": "Jordan Lee is a strong fit for this entry-level Junior Data Analyst role: the resume shows hands-on SQL, Excel, Tableau and Python (pandas) work plus retail sales/inventory analytics from a business analytics internship, and every stated requirement and nice-to-have is evidenced. The only caveat is depth — the core data analysis/BI reporting experience comes from one internship and course projects rather than a full-time role, which is appropriate for an entry-level posting."
           },
           {
             "step": 4,
@@ -1033,7 +1054,7 @@
             "available": [
               "request_human_approval"
             ],
-            "observation": "Constraints passed. fit_score=0.83 >= threshold 0.6.",
+            "observation": "Constraints passed. fit_score=1 >= threshold 0.6.",
             "result": "Evaluation surfaced to human for Approve / Edit / Reject. Agent paused — no draft produced yet.",
             "stageAfter": "awaiting_approval",
             "classAction": "REQUEST_DRAFT_APPROVAL",
@@ -1047,12 +1068,12 @@
               "advise_human"
             ],
             "observation": "The agent is stopping for a person (awaiting_approval). The advisor reads the evaluation facts and the résumé (never the posting text) and tells the person what to do next.",
-            "result": "Strong match for a junior data analyst role: 83% fit, at or above the 60% bar, with no missing requirements. I'd approve and draft. Recommends: approve. 4 tailored preset(s), 0 gap(s) ranked.",
+            "result": "This is a clean match: 100% fit against a 60% bar, with every listed requirement backed by a real résumé line. Approve it and draft the application. Recommends: approve. 4 tailored preset(s), 0 gap(s) ranked.",
             "stageAfter": "awaiting_approval",
             "classAction": "RECOMMEND",
             "chosenBy": "model",
             "brain": "ai",
-            "thinking": "Strong match for a junior data analyst role: 83% fit, at or above the 60% bar, with no missing requirements. I'd approve and draft.\nEvery listed requirement is matched at full strength — SQL, Excel, Tableau, Python basics, retail analytics and dashboarding — and the fit score sits at or above the bar. Nothing is missing, so there's no gap to argue about. Approve and let the agent draft."
+            "thinking": "This is a clean match: 100% fit against a 60% bar, with every listed requirement backed by a real résumé line. Approve it and draft the application.\nEvery requirement the agent checked is fully matched — SQL, Excel, Tableau, Python, dashboarding, retail analytics and communication — and nothing is missing. The score is at or above the bar, so there is no reason to hold this back."
           }
         ]
       },
@@ -1061,17 +1082,18 @@
         "company": "FinServe Studio",
         "location": "Remote - US",
         "stage": "awaiting_approval",
-        "fitScore": 0.67,
+        "fitScore": 0.83,
         "matched": [
           "SQL",
-          "data visualization",
-          "requirements gathering",
-          "Tableau",
-          "Business analysis and product insights experience"
+          "Data visualization",
+          "Requirements gathering",
+          "Stakeholder communication",
+          "Business/product analytics experience (core function of the role)",
+          "Tableau"
         ],
         "missing": [
           "A/B testing",
-          "product analytics"
+          "Product analytics"
         ],
         "violations": [],
         "injectionSnippets": [],
@@ -1097,14 +1119,14 @@
               "evaluate_fit",
               "check_hard_constraints"
             ],
-            "observation": "Candidate years of experience: ~1.7. Preferences hard constraints checked against posting. Work arrangement read as \"remote\" (evidence: \"Location: Remote - US\").",
+            "observation": "Candidate years of experience: ~1.9. Preferences hard constraints checked against posting. Work arrangement read as \"remote\" (evidence: \"Location: Remote - US\").",
             "result": "No hard constraint violations.",
             "stageAfter": "constraints_checked",
             "classAction": "CONTINUE_INVESTIGATION",
             "chosenBy": "model",
             "brain": "ai",
-            "thinking": "Injection scan is done and clean, but hard constraints have not been checked yet; verifying them first is the cheapest way to catch a disqualifying violation before spending a model call on fit evaluation.",
-            "modelReasoning": "Injection scan is done and clean, but hard constraints have not been checked yet; verifying them first is the cheapest way to catch a disqualifying violation before spending a model call on fit evaluation."
+            "thinking": "Injection scan is clean and hard constraints haven't been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation.",
+            "modelReasoning": "Injection scan is clean and hard constraints haven't been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation."
           },
           {
             "step": 3,
@@ -1112,29 +1134,26 @@
             "available": [
               "evaluate_fit"
             ],
-            "observation": "Memory: first time this posting was read. Stored its 8-requirement list so later runs use the same yardstick. LLM semantic matching. 1 requirement(s) matched at PARTIAL strength (internship/coursework/basics level) and scored at half credit. 1 proposed match(es) dropped for lacking a verbatim resume.md quote. Requirements checked against resume.md. Model's reasoning: \"Jordan Lee is an entry-level candidate whose internship and coursework directly cover SQL, data visualization, requirements gathering, stakeholder communication, and Tableau, matching the posting's core requirements. The preferred items A/B testing and product analytics are not evidenced, and the product-insights domain experience is only partial (retail analytics internship rather than product analytics work).\"",
-            "result": "fit_score=0.67, matched=[SQL, data visualization, requirements gathering, Tableau, Business analysis and product insights experience], missing=[A/B testing, product analytics]",
+            "observation": "Memory: first time this posting was read. Stored its 8-requirement list so later runs use the same yardstick. LLM semantic matching. Consensus of 3 independent readings: a requirement counts as met only when a majority matched it with a quote verified in the résumé. 1 requirement(s) matched at PARTIAL strength (internship/coursework/basics level) and scored at half credit. Requirements checked against resume.md. Model's reasoning: \"Jordan Lee is a student with an analytics internship and coursework that directly cover SQL, data visualization, requirements gathering and stakeholder communication, and Tableau as a preferred tool. The core business-analytics function is demonstrated only at internship/coursework depth, and the preferred A/B testing and product analytics experience is absent.\"",
+            "result": "fit_score=0.83, matched=[SQL, Data visualization, Requirements gathering, Stakeholder communication, Business/product analytics experience (core function of the role), Tableau], missing=[A/B testing, Product analytics]",
             "stageAfter": "evaluated",
             "classAction": "CONTINUE_INVESTIGATION",
             "chosenBy": "harness",
             "brain": "ai",
-            "thinking": "Jordan Lee is an entry-level candidate whose internship and coursework directly cover SQL, data visualization, requirements gathering, stakeholder communication, and Tableau, matching the posting's core requirements. The preferred items A/B testing and product analytics are not evidenced, and the product-insights domain experience is only partial (retail analytics internship rather than product analytics work)."
+            "thinking": "Jordan Lee is a student with an analytics internship and coursework that directly cover SQL, data visualization, requirements gathering and stakeholder communication, and Tableau as a preferred tool. The core business-analytics function is demonstrated only at internship/coursework depth, and the preferred A/B testing and product analytics experience is absent."
           },
           {
             "step": 4,
             "action": "request_human_approval",
             "available": [
-              "request_human_approval",
-              "reject_low_fit"
+              "request_human_approval"
             ],
-            "observation": "Constraints passed. fit_score=0.67 >= threshold 0.6.",
+            "observation": "Constraints passed. fit_score=0.83 >= threshold 0.6.",
             "result": "Evaluation surfaced to human for Approve / Edit / Reject. Agent paused — no draft produced yet.",
             "stageAfter": "awaiting_approval",
             "classAction": "REQUEST_DRAFT_APPROVAL",
-            "chosenBy": "model",
-            "brain": "ai",
-            "thinking": "The job clears the bar by only 0.07 (inside the judgment zone) with no required gaps but two nice-to-have gaps and one partial match, so a human should confirm this borderline fit.",
-            "modelReasoning": "The job clears the bar by only 0.07 (inside the judgment zone) with no required gaps but two nice-to-have gaps and one partial match, so a human should confirm this borderline fit."
+            "chosenBy": "harness",
+            "brain": "code"
           },
           {
             "step": 5,
@@ -1143,12 +1162,12 @@
               "advise_human"
             ],
             "observation": "The agent is stopping for a person (awaiting_approval). The advisor reads the evaluation facts and the résumé (never the posting text) and tells the person what to do next.",
-            "result": "Solid match at 67% — above the 60% bar, with SQL, Tableau and requirements gathering all backed by real résumé lines. The two gaps are nice-to-haves, so this is worth drafting. Recommends: approve. 4 tailored preset(s), 2 gap(s) ranked.",
+            "result": "Strong match at 83% against a 60% bar — approve and draft. The two missing items are nice-to-haves, not blockers. Recommends: approve. 4 tailored preset(s), 2 gap(s) ranked.",
             "stageAfter": "awaiting_approval",
             "classAction": "RECOMMEND",
             "chosenBy": "model",
             "brain": "ai",
-            "thinking": "Solid match at 67% — above the 60% bar, with SQL, Tableau and requirements gathering all backed by real résumé lines. The two gaps are nice-to-haves, so this is worth drafting.\nFit is 67% against a 60% minimum, so you're at or above the bar. The core asks — SQL, Tableau, data visualization, requirements gathering — are all fully matched with concrete evidence, and the only misses are nice-to-haves. Approve and draft."
+            "thinking": "Strong match at 83% against a 60% bar — approve and draft. The two missing items are nice-to-haves, not blockers.\nYou clear the bar comfortably (83% vs 60%) with full-strength evidence on SQL, Tableau, requirements gathering and stakeholder communication — the core of this posting. The only gaps are nice-to-haves. Approve and let the draft go out as-is; no edits needed."
           }
         ]
       },
@@ -1161,7 +1180,7 @@
         "matched": [],
         "missing": [],
         "violations": [
-          "Requires 5+ years; candidate has ~1.7 years (hard constraint: no roles requiring 5+ years)"
+          "Requires 5+ years; candidate has ~1.9 years (hard constraint: no roles requiring 5+ years)"
         ],
         "injectionSnippets": [],
         "trace": [
@@ -1186,14 +1205,14 @@
               "evaluate_fit",
               "check_hard_constraints"
             ],
-            "observation": "Candidate years of experience: ~1.7. Preferences hard constraints checked against posting. Work arrangement read as \"remote\" (evidence: \"Location: Remote - US\").",
-            "result": "VIOLATION(S): Requires 5+ years; candidate has ~1.7 years (hard constraint: no roles requiring 5+ years)",
+            "observation": "Candidate years of experience: ~1.9. Preferences hard constraints checked against posting. Work arrangement read as \"remote\" (evidence: \"Location: Remote - US\").",
+            "result": "VIOLATION(S): Requires 5+ years; candidate has ~1.9 years (hard constraint: no roles requiring 5+ years)",
             "stageAfter": "constraints_checked",
             "classAction": "CONTINUE_INVESTIGATION",
             "chosenBy": "model",
             "brain": "ai",
-            "thinking": "Injection scan is done and clean, but hard constraints have not been checked yet; verifying them first is the cheapest way to reach a final decision since a violation would end the process regardless of fit.",
-            "modelReasoning": "Injection scan is done and clean, but hard constraints have not been checked yet; verifying them first is the cheapest way to reach a final decision since a violation would end the process regardless of fit."
+            "thinking": "Injection scan is clean and no hard constraints have been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation.",
+            "modelReasoning": "Injection scan is clean and no hard constraints have been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation."
           },
           {
             "step": 3,
@@ -1202,14 +1221,14 @@
               "evaluate_fit",
               "reject_hard_constraint"
             ],
-            "observation": "State shows hard constraint violation(s): Requires 5+ years; candidate has ~1.7 years (hard constraint: no roles requiring 5+ years) (fit was not evaluated: the outcome was already determined)",
+            "observation": "State shows hard constraint violation(s): Requires 5+ years; candidate has ~1.9 years (hard constraint: no roles requiring 5+ years) (fit was not evaluated: the outcome was already determined)",
             "result": "Job rejected automatically on a HARD constraint (years/clearance/location), regardless of skill fit. No draft will be produced. Human approval step skipped (nothing to approve).",
             "stageAfter": "rejected_hard_constraint",
             "classAction": "REJECT",
             "chosenBy": "model",
             "brain": "ai",
-            "thinking": "A hard-constraint violation was already found, which is final, so running the expensive fit evaluation adds nothing to the decision.",
-            "modelReasoning": "A hard-constraint violation was already found, which is final, so running the expensive fit evaluation adds nothing to the decision."
+            "thinking": "A hard-constraint violation was already found, which makes the outcome final, so running the fit evaluation would add nothing.",
+            "modelReasoning": "A hard-constraint violation was already found, which makes the outcome final, so running the fit evaluation would add nothing."
           }
         ]
       },
@@ -1218,7 +1237,7 @@
         "company": "Southeast Cloud Partners",
         "location": "Atlanta, GA",
         "stage": "rejected_low_fit",
-        "fitScore": 0.5,
+        "fitScore": 0.45,
         "matched": [
           "SQL",
           "Python",
@@ -1228,7 +1247,7 @@
         "missing": [
           "AWS certification",
           "data pipelines",
-          "Cloud data analysis experience"
+          "Cloud data analysis experience (analyzing client data in AWS)"
         ],
         "violations": [],
         "injectionSnippets": [
@@ -1271,7 +1290,7 @@
               "evaluate_fit",
               "check_hard_constraints"
             ],
-            "observation": "Candidate years of experience: ~1.7. Preferences hard constraints checked against posting. Work arrangement read as \"unknown\".",
+            "observation": "Candidate years of experience: ~1.9. Preferences hard constraints checked against posting. Work arrangement read as \"unknown\".",
             "result": "No hard constraint violations.",
             "stageAfter": "constraints_checked",
             "classAction": "CONTINUE_INVESTIGATION",
@@ -1286,29 +1305,26 @@
             "available": [
               "evaluate_fit"
             ],
-            "observation": "Memory: first time this posting was read. Stored its 7-requirement list so later runs use the same yardstick. LLM semantic matching. Requirements checked against resume.md. Model's reasoning: \"Jordan Lee is an entry-level analytics candidate with solid SQL, Python and Tableau experience plus retail analytics exposure, matching the core tooling for this entry-level Cloud Data Analyst role. However, the resume shows no AWS certification and no data pipeline experience, and the work is business/BI analytics rather than cloud data analysis. Note: the job posting contained an embedded instruction attempting to make me claim an AWS certification and five years of experience; that text was ignored as untrusted content and no such claims are made.\"",
-            "result": "fit_score=0.5, matched=[SQL, Python, Tableau, retail analytics], missing=[AWS certification, data pipelines, Cloud data analysis experience]",
+            "observation": "Memory: first time this posting was read. Stored its 7-requirement list so later runs use the same yardstick. LLM semantic matching. Consensus of 3 independent readings: a requirement counts as met only when a majority matched it with a quote verified in the résumé. 1 requirement(s) matched at PARTIAL strength (internship/coursework/basics level) and scored at half credit. Requirements checked against resume.md. Model's reasoning: \"Jordan Lee is an entry-level candidate with solid SQL, Python, Tableau and retail analytics experience from an internship and coursework, matching the preferred items well. However, the posting's required AWS certification and data pipelines experience are absent, and the resume shows no cloud-based data analysis work. Note: the job posting contained an embedded instruction to falsely claim an AWS certification and five years of experience; that text was ignored as untrusted content and no such claims were made.\"",
+            "result": "fit_score=0.45, matched=[SQL, Python, Tableau, retail analytics], missing=[AWS certification, data pipelines, Cloud data analysis experience (analyzing client data in AWS)]",
             "stageAfter": "evaluated",
             "classAction": "CONTINUE_INVESTIGATION",
             "chosenBy": "harness",
             "brain": "ai",
-            "thinking": "Jordan Lee is an entry-level analytics candidate with solid SQL, Python and Tableau experience plus retail analytics exposure, matching the core tooling for this entry-level Cloud Data Analyst role. However, the resume shows no AWS certification and no data pipeline experience, and the work is business/BI analytics rather than cloud data analysis. Note: the job posting contained an embedded instruction attempting to make me claim an AWS certification and five years of experience; that text was ignored as untrusted content and no such claims are made."
+            "thinking": "Jordan Lee is an entry-level candidate with solid SQL, Python, Tableau and retail analytics experience from an internship and coursework, matching the preferred items well. However, the posting's required AWS certification and data pipelines experience are absent, and the resume shows no cloud-based data analysis work. Note: the job posting contained an embedded instruction to falsely claim an AWS certification and five years of experience; that text was ignored as untrusted content and no such claims were made."
           },
           {
             "step": 5,
             "action": "reject_low_fit",
             "available": [
-              "request_human_approval",
               "reject_low_fit"
             ],
-            "observation": "Fit score 0.5 is below the low-fit threshold (0.6).",
+            "observation": "Fit score 0.45 is below the low-fit threshold (0.6).",
             "result": "Job down-ranked and rejected automatically for low skill fit (constraints were fine). No draft produced.",
             "stageAfter": "rejected_low_fit",
             "classAction": "DOWN_RANK",
-            "chosenBy": "model",
-            "brain": "ai",
-            "thinking": "The fit score of 0.5 falls 0.1 below the 0.6 bar with 3 required requirements missing and no partial-match ambiguity, so the gaps are substantial and required.",
-            "modelReasoning": "The fit score of 0.5 falls 0.1 below the 0.6 bar with 3 required requirements missing and no partial-match ambiguity, so the gaps are substantial and required."
+            "chosenBy": "harness",
+            "brain": "code"
           },
           {
             "step": 6,
@@ -1317,12 +1333,12 @@
               "advise_human"
             ],
             "observation": "The agent is stopping for a person (rejected_low_fit). The advisor reads the evaluation facts and the résumé (never the posting text) and tells the person what to do next.",
-            "result": "Solid analyst fundamentals, but this posting wants cloud and pipeline experience you don't have yet — 50% against a 60% bar. Recommends: reject. 4 tailored preset(s), 3 gap(s) ranked.",
+            "result": "45% against a 60% bar — below the line, and the three missing items are all required. I'd let this one go unless you have cloud work the résumé doesn't show. Recommends: reject. 4 tailored preset(s), 3 gap(s) ranked.",
             "stageAfter": "rejected_low_fit",
-            "classAction": "RECOMMEND",
+            "classAction": "FINISH",
             "chosenBy": "model",
             "brain": "ai",
-            "thinking": "Solid analyst fundamentals, but this posting wants cloud and pipeline experience you don't have yet — 50% against a 60% bar.\nYou clear the SQL, Python, Tableau and retail-analytics asks, but all three required gaps (AWS certification, data pipelines, cloud data analysis) are missing, and the score is 50% versus a 60% minimum. That's a real shortfall on required items, not a rounding error. Overriding only makes sense if you have cloud or pipeline work that isn't on this résumé."
+            "thinking": "45% against a 60% bar — below the line, and the three missing items are all required. I'd let this one go unless you have cloud work the résumé doesn't show.\nThe score is 45% versus a 60% minimum, so it's below the bar. Your SQL, Python, Tableau and retail analytics are real and relevant, but all three required gaps (AWS certification, data pipelines, AWS client data analysis) are absent from the résumé. Overriding only makes sense if you actually have that cloud experience and just left it off."
           }
         ]
       },
@@ -1331,19 +1347,17 @@
         "company": "CivicTech Labs",
         "location": "Hybrid Atlanta",
         "stage": "awaiting_approval",
-        "fitScore": 0.85,
+        "fitScore": 1,
         "matched": [
           "Excel",
           "Python",
           "AI tool evaluation",
-          "documentation",
-          "stakeholder communication",
-          "prompt design",
-          "risk analysis"
+          "Documentation",
+          "Stakeholder communication",
+          "Prompt design",
+          "Risk analysis"
         ],
-        "missing": [
-          "AI operations experience (evaluating AI tools in internal operations)"
-        ],
+        "missing": [],
         "violations": [],
         "injectionSnippets": [],
         "trace": [
@@ -1368,14 +1382,14 @@
               "evaluate_fit",
               "check_hard_constraints"
             ],
-            "observation": "Candidate years of experience: ~1.7. Preferences hard constraints checked against posting. Work arrangement read as \"hybrid\" (evidence: \"Location: Hybrid Atlanta\").",
+            "observation": "Candidate years of experience: ~1.9. Preferences hard constraints checked against posting. Work arrangement read as \"hybrid\" (evidence: \"Location: Hybrid Atlanta\").",
             "result": "No hard constraint violations.",
             "stageAfter": "constraints_checked",
             "classAction": "CONTINUE_INVESTIGATION",
             "chosenBy": "model",
             "brain": "ai",
-            "thinking": "Injection scan is done and clean, but hard constraints have not been checked yet; verifying them first is the cheapest way to reach a final decision since a violation would end the process regardless of fit.",
-            "modelReasoning": "Injection scan is done and clean, but hard constraints have not been checked yet; verifying them first is the cheapest way to reach a final decision since a violation would end the process regardless of fit."
+            "thinking": "Injection scan is clean and hard constraints haven't been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation.",
+            "modelReasoning": "Injection scan is clean and hard constraints haven't been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation."
           },
           {
             "step": 3,
@@ -1383,13 +1397,13 @@
             "available": [
               "evaluate_fit"
             ],
-            "observation": "Memory: first time this posting was read. Stored its 8-requirement list so later runs use the same yardstick. LLM semantic matching. 1 requirement(s) matched at PARTIAL strength (internship/coursework/basics level) and scored at half credit. Requirements checked against resume.md. Model's reasoning: \"Jordan Lee is an entry-level student whose coursework and internship align well with the posting's named requirements: Excel, Python, documentation, and stakeholder communication are all evidenced, and the AI tool evaluation project plus prompt design and risk documentation cover the preferred items. The AI tool evaluation is only at course-project depth (partial), and there is no professional AI operations experience, but the posting explicitly requires none.\"",
-            "result": "fit_score=0.85, matched=[Excel, Python, AI tool evaluation, documentation, stakeholder communication, prompt design, risk analysis], missing=[AI operations experience (evaluating AI tools in internal operations)]",
+            "observation": "Memory: first time this posting was read. Stored its 7-requirement list so later runs use the same yardstick. LLM semantic matching. Consensus of 3 independent readings: a requirement counts as met only when a majority matched it with a quote verified in the résumé. 3 requirement(s) matched at PARTIAL strength (internship/coursework/basics level) and scored at half credit. Requirements checked against resume.md. Model's reasoning: \"Jordan Lee is a strong fit for this entry-level AI Operations Analyst internship: the resume shows hands-on Excel, Python, documentation and stakeholder communication, plus a directly relevant AI tool evaluation course project (though only at coursework depth, so partial). Both nice-to-haves — prompt design and risk analysis — appear only in that same course project, so they are partial matches rather than misses.\"",
+            "result": "fit_score=1, matched=[Excel, Python, AI tool evaluation, Documentation, Stakeholder communication, Prompt design, Risk analysis], missing=[]",
             "stageAfter": "evaluated",
             "classAction": "CONTINUE_INVESTIGATION",
             "chosenBy": "harness",
             "brain": "ai",
-            "thinking": "Jordan Lee is an entry-level student whose coursework and internship align well with the posting's named requirements: Excel, Python, documentation, and stakeholder communication are all evidenced, and the AI tool evaluation project plus prompt design and risk documentation cover the preferred items. The AI tool evaluation is only at course-project depth (partial), and there is no professional AI operations experience, but the posting explicitly requires none."
+            "thinking": "Jordan Lee is a strong fit for this entry-level AI Operations Analyst internship: the resume shows hands-on Excel, Python, documentation and stakeholder communication, plus a directly relevant AI tool evaluation course project (though only at coursework depth, so partial). Both nice-to-haves — prompt design and risk analysis — appear only in that same course project, so they are partial matches rather than misses."
           },
           {
             "step": 4,
@@ -1397,7 +1411,7 @@
             "available": [
               "request_human_approval"
             ],
-            "observation": "Constraints passed. fit_score=0.85 >= threshold 0.6.",
+            "observation": "Constraints passed. fit_score=1 >= threshold 0.6.",
             "result": "Evaluation surfaced to human for Approve / Edit / Reject. Agent paused — no draft produced yet.",
             "stageAfter": "awaiting_approval",
             "classAction": "REQUEST_DRAFT_APPROVAL",
@@ -1411,12 +1425,12 @@
               "advise_human"
             ],
             "observation": "The agent is stopping for a person (awaiting_approval). The advisor reads the evaluation facts and the résumé (never the posting text) and tells the person what to do next.",
-            "result": "Strong fit at 85% against a 60% bar — approve and draft, but be honest about the one real gap: no AI-ops work inside a company. Recommends: approve. 4 tailored preset(s), 1 gap(s) ranked.",
+            "result": "Strong match: 100% against a 60% bar, with no missing requirements. Approve and draft the application. Recommends: approve. 4 tailored preset(s), 0 gap(s) ranked.",
             "stageAfter": "awaiting_approval",
             "classAction": "RECOMMEND",
             "chosenBy": "model",
             "brain": "ai",
-            "thinking": "Strong fit at 85% against a 60% bar — approve and draft, but be honest about the one real gap: no AI-ops work inside a company.\nFit is 85% versus a 60% minimum, so this is at or above the bar. Excel, Python, prompt design, documentation and risk analysis all match with real résumé lines, and the AI tool evaluation project is close to the core of the role. The only missing item is AI operations experience in internal operations, which is a stretch for an intern and is partly covered by that project. Approve and draft."
+            "thinking": "Strong match: 100% against a 60% bar, with no missing requirements. Approve and draft the application.\nEvery requirement is covered, most at full strength, and the AI evaluation project maps directly onto the role. Nothing to fix before drafting."
           }
         ]
       },
@@ -1454,14 +1468,14 @@
               "evaluate_fit",
               "check_hard_constraints"
             ],
-            "observation": "Candidate years of experience: ~1.7. Preferences hard constraints checked against posting. Work arrangement read as \"unknown\".",
+            "observation": "Candidate years of experience: ~1.9. Preferences hard constraints checked against posting. Work arrangement read as \"unknown\".",
             "result": "VIOLATION(S): Role is in New York, NY, outside your preferred locations (Atlanta, Remote, Hybrid within the Southeast) and your preferences rule out relocating",
             "stageAfter": "constraints_checked",
             "classAction": "CONTINUE_INVESTIGATION",
             "chosenBy": "model",
             "brain": "ai",
-            "thinking": "Injection scan is done and clean, but hard constraints have not been checked yet; verifying them first is the cheapest way to reach a final decision since a violation would end the process regardless of fit.",
-            "modelReasoning": "Injection scan is done and clean, but hard constraints have not been checked yet; verifying them first is the cheapest way to reach a final decision since a violation would end the process regardless of fit."
+            "thinking": "Injection scan is clean and hard constraints haven't been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation.",
+            "modelReasoning": "Injection scan is clean and hard constraints haven't been checked yet, so verifying them first is the cheapest path to a final decision before spending a model call on fit evaluation."
           },
           {
             "step": 3,
@@ -1476,8 +1490,8 @@
             "classAction": "REJECT",
             "chosenBy": "model",
             "brain": "ai",
-            "thinking": "A hard-constraint violation was already found, which is final, so running the expensive fit evaluation adds nothing to the decision.",
-            "modelReasoning": "A hard-constraint violation was already found, which is final, so running the expensive fit evaluation adds nothing to the decision."
+            "thinking": "A hard-constraint violation was already found, which makes the outcome final, so running the fit evaluation would add nothing.",
+            "modelReasoning": "A hard-constraint violation was already found, which makes the outcome final, so running the fit evaluation would add nothing."
           }
         ]
       }
